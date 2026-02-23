@@ -57,7 +57,7 @@ export default function ContactPage() {
                     <div className="flex flex-col md:flex-row items-center justify-between gap-6">
                         <div>
                             <h2 className="text-2xl md:text-3xl font-bold font-serif text-white mb-2">Want a Free Quote?</h2>
-                            <p className="text-white/70">Fill our quick form and get a customized itinerary with the best prices — within 1 hour!</p>
+                            <p className="text-white/70">Fill our quick form and get a customized itinerary — within 1 hour!</p>
                         </div>
                         <Link
                             href="/quote"

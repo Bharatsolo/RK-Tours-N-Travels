@@ -29,7 +29,6 @@ export default function Footer() {
                         <li><Link href="/packages?category=domestic" className="hover:text-accent transition-colors">Domestic Tours</Link></li>
                         <li><Link href="/packages?category=international" className="hover:text-accent transition-colors">International Tours</Link></li>
                         <li><Link href="/blog" className="hover:text-accent transition-colors">Travel Blog</Link></li>
-                        <li><Link href="/compare" className="hover:text-accent transition-colors">Compare Packages</Link></li>
                         <li><Link href="/contact" className="hover:text-accent transition-colors">Contact Us</Link></li>
                     </ul>
                 </div>

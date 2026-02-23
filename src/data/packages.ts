@@ -8,7 +8,7 @@ export const packages: TourPackage[] = [
         category: 'international',
         duration: '7 Nights / 8 Days',
         nights: 7, days: 8,
-        price: 89999, originalPrice: 115000,
+        
         description: 'Embark on an unforgettable journey through Russia\'s most iconic cities — Moscow and St. Petersburg. Walk through the legendary Red Square, marvel at the colourful domes of St. Basil\'s Cathedral, and explore the world-famous Hermitage Museum. This carefully curated package includes visa assistance, comfortable 4-star hotel stays, daily breakfast, and guided city tours. Whether you\'re a history buff, art lover, or simply seeking a unique European experience, Majestic Russia promises memories that will last a lifetime.',
         images: [
             '/images/photo-1547471080-7cc2caa01a7e.jpg',
@@ -37,7 +37,7 @@ export const packages: TourPackage[] = [
         category: 'international',
         duration: '5 Nights / 6 Days',
         nights: 5, days: 6,
-        price: 54999, originalPrice: 75000,
+        
         description: 'Experience the magic of Dubai — where tradition meets futuristic architecture. From the world\'s tallest building Burj Khalifa to the golden dunes of the Arabian Desert, this package covers it all. Enjoy a thrilling desert safari with BBQ dinner, cruise along the Marina under the stars, and shop till you drop at the Dubai Mall. This is the perfect family or honeymoon getaway with comfortable 4-star hotel stays and hassle-free transfers throughout.',
         images: [
             '/images/photo-1518684079-3c830dcef090.jpg',
@@ -63,7 +63,7 @@ export const packages: TourPackage[] = [
         category: 'international',
         duration: '5 Nights / 6 Days',
         nights: 5, days: 6,
-        price: 42999, originalPrice: 55000,
+        
         description: 'Discover the diverse beauty of Malaysia — a tropical paradise where ancient rainforests meet modern skyscrapers. Stand in awe of the iconic Petronas Twin Towers, explore the mystical Batu Caves, and take a cable car ride to the cool Genting Highlands with its world-class casino and theme parks. This package is perfect for families, couples, or friends looking for an affordable yet luxurious Southeast Asian vacation with Indian-friendly food options available everywhere.',
         images: [
             '/images/photo-1596422846543-75c6fc197f07.jpg',
@@ -88,7 +88,7 @@ export const packages: TourPackage[] = [
         category: 'international',
         duration: '4 Nights / 5 Days',
         nights: 4, days: 5,
-        price: 49999, originalPrice: 65000,
+        
         description: 'Singapore is clean, safe, and incredibly fun — the perfect international destination for first-time travellers and families. Experience the futuristic Gardens by the Bay, scream your lungs out at Universal Studios, take a Night Safari tram ride through the jungle, and marvel at the Marina Bay Sands light show. With world-class food (plenty of vegetarian options!), efficient public transport, and zero language barriers, Singapore is India\'s favourite international holiday.',
         images: [
             '/images/photo-1525625293386-3f8f99389edd.jpg',
@@ -113,7 +113,7 @@ export const packages: TourPackage[] = [
         category: 'international',
         duration: '5 Nights / 6 Days',
         nights: 5, days: 6,
-        price: 34999, originalPrice: 45000,
+        
         description: 'Thailand is the most popular international destination for Indian travellers — and for good reason! This Bangkok + Pattaya combo package gives you the best of both worlds: the vibrant nightlife and shopping of Bangkok, and the beautiful beaches and island hopping of Pattaya. Visit the magnificent Grand Palace, enjoy the famous Alcazar cabaret show, splash around at Coral Island, and shop for bargains at Chatuchak Market. Delicious Indian food available everywhere!',
         images: [
             '/images/photo-1528181304800-259b08848526.jpg',
@@ -139,7 +139,7 @@ export const packages: TourPackage[] = [
         category: 'international',
         duration: '6 Nights / 7 Days',
         nights: 6, days: 7,
-        price: 44999, originalPrice: 60000,
+        
         description: 'Vietnam is a hidden gem of Southeast Asia — offering breathtaking natural beauty, rich history, and incredible food at very affordable prices. Cruise through the emerald waters of Ha Long Bay, walk through the ancient lantern-lit streets of Hoi An, cross the stunning Golden Bridge held by giant stone hands, and explore the bustling streets of Hanoi. This tour covers the best of Northern and Central Vietnam, giving you a taste of authentic Vietnamese culture.',
         images: [
 
@@ -165,7 +165,7 @@ export const packages: TourPackage[] = [
         category: 'international',
         duration: '5 Nights / 6 Days',
         nights: 5, days: 6,
-        price: 46999, originalPrice: 65000,
+        
         description: 'Bali is the ultimate romantic getaway — a paradise island where ancient temples sit among lush rice terraces, and dramatic cliffside sunsets take your breath away. This honeymoon-special package includes stays in private pool villas, a sunset dinner at Jimbaran Bay, the iconic Ubud Swing over a jungle valley, visits to stunning water temples, and thrilling water sports on pristine beaches. Bali caters beautifully to Indian vegetarians, making it the perfect dream destination.',
         images: [
             '/images/photo-1537996194471-e657df975ab4.jpg',
@@ -192,7 +192,7 @@ export const packages: TourPackage[] = [
         category: 'international',
         duration: '3 Nights / 4 Days',
         nights: 3, days: 4,
-        price: 74999, originalPrice: 110000,
+        
         description: 'The Maldives needs no introduction — it\'s the ultimate luxury beach destination on every traveller\'s bucket list. Stay in an overwater villa with a glass floor, wake up to turquoise lagoons, snorkel with colourful reef fish, and dine under the stars on a private sandbank. This all-inclusive package takes care of everything — flights, seaplane transfers, resort stay, and all meals — so you can focus on creating unforgettable romantic memories in paradise.',
         images: [
             '/images/photo-1514282401047-d79a71a590e8.jpg',
@@ -217,7 +217,7 @@ export const packages: TourPackage[] = [
         category: 'domestic',
         duration: '5 Nights / 6 Days',
         nights: 5, days: 6,
-        price: 18999, originalPrice: 28000,
+        
         description: 'Kerala truly lives up to its name — God\'s Own Country. This package takes you through the misty tea plantations of Munnar, the spice gardens and wildlife of Thekkady, and the serene backwaters of Alleppey on a traditional houseboat. Wake up to the aroma of fresh Kerala coffee, feast on authentic Sadhya meals served on banana leaves, and cruise through palm-fringed canals as the sun sets over the backwaters. A rejuvenating and soul-soothing experience for every kind of traveller.',
         images: [
             '/images/photo-1602216056096-3b40cc0c9944.jpg',
@@ -243,7 +243,7 @@ export const packages: TourPackage[] = [
         category: 'domestic',
         duration: '3 Nights / 4 Days',
         nights: 3, days: 4,
-        price: 14999, originalPrice: 22000,
+        
         description: 'Goa — India\'s favourite beach destination! Whether you\'re planning a friends\' trip, family holiday, or a romantic getaway, Goa has something for everyone. Sunbathe on golden beaches, explore ancient Portuguese churches, sail on the Mandovi River cruise with live music, and chase the magnificent Dudhsagar Waterfalls through jungle trails. North Goa brings the party vibes, while South Goa offers peaceful pristine beaches. This package gives you the perfect mix of both worlds!',
         images: [
             '/images/photo-1512343879784-a960bf40e7f2.jpg',
@@ -266,7 +266,7 @@ export const packages: TourPackage[] = [
         category: 'domestic',
         duration: '5 Nights / 6 Days',
         nights: 5, days: 6,
-        price: 16999, originalPrice: 24000,
+        
         description: 'Escape to the snow-capped mountains of Himachal Pradesh! Manali is India\'s most popular hill station, offering breathtaking views, adventure activities, and romantic vibes. Play in the snow at Solang Valley, visit the ancient Hadimba Temple nestled in cedar forests, enjoy river rafting at Kullu, and soak in the natural hot springs of Manikaran. Whether it\'s your honeymoon or a family vacation, Manali in winter is pure magic — snow-covered mountains, cozy bonfires, and steaming momos!',
         images: [
             '/images/photo-1626621341517-bbf3d9990a23.jpg',
@@ -290,7 +290,7 @@ export const packages: TourPackage[] = [
         category: 'domestic',
         duration: '3 Nights / 4 Days',
         nights: 3, days: 4,
-        price: 12999, originalPrice: 18000,
+        
         description: 'Chennai, the gateway to South India, is a city where ancient Dravidian temples, colonial architecture, and modern IT hubs coexist beautifully. Walk along the longest urban beach in India — Marina Beach, marvel at the intricately carved Kapaleeshwarar Temple, explore the UNESCO World Heritage site of Mahabalipuram with its stunning shore temples and rock carvings, and savour the world\'s best filter coffee and dosas. A cultural feast for the senses!',
         images: [
             '/images/photo-1582510003544-4d00b7f74220.jpg',
@@ -313,7 +313,7 @@ export const packages: TourPackage[] = [
         category: 'domestic',
         duration: '3 Nights / 4 Days',
         nights: 3, days: 4,
-        price: 13999, originalPrice: 20000,
+        
         description: 'Bangalore — India\'s Silicon Valley — is not just about tech companies! This vibrant city offers beautiful gardens, historic palaces, buzzing nightlife, and some of the best craft breweries in the country. Explore the majestic Bangalore Palace inspired by Windsor Castle, walk through the centuries-old Lalbagh Botanical Garden, seek blessings at the stunning ISKCON Temple, and indulge in the city\'s legendary food scene — from Vidyarthi Bhavan\'s dosas to Indiranagar\'s microbreweries.',
         images: [
             '/images/photo-1596176530529-78163a4f7af2.jpg',
@@ -336,7 +336,7 @@ export const packages: TourPackage[] = [
         category: 'domestic',
         duration: '6 Nights / 7 Days',
         nights: 6, days: 7,
-        price: 22999, originalPrice: 32000,
+        
         description: 'Tamil Nadu is the heartland of Dravidian temple architecture — home to some of the most magnificent and ancient temples in the world. This spiritual circuit takes you from the towering gopurams of Madurai\'s Meenakshi Temple to the sacred shores of Rameswaram, the southernmost tip of India at Kanyakumari, and the UNESCO heritage temples of Thanjavur. Every temple tells a story that spans millennia. Perfect for spiritual seekers, history lovers, and photography enthusiasts alike.',
         images: [
             '/images/photo-1582510003544-4d00b7f74220.jpg',
@@ -360,7 +360,7 @@ export const packages: TourPackage[] = [
         category: 'domestic',
         duration: '3 Nights / 4 Days',
         nights: 3, days: 4,
-        price: 11999, originalPrice: 16000,
+        
         description: 'Pondicherry (now Puducherry) is a charming coastal town that feels like a slice of France in India. Walk through the pastel-coloured streets of the French Quarter, relax at the peaceful Auroville, sip coffee at quaint European cafés, and watch the sunrise over the Bay of Bengal at Rock Beach. Pondy is perfect for those seeking a laid-back, Instagram-worthy holiday without the long-haul flight. It\'s romantic, peaceful, and full of character — ideal for couples and solo travellers alike.',
         images: [
             '/images/photo-1616843413587-9e3a37f7bbd8.jpg',
@@ -382,7 +382,7 @@ export const packages: TourPackage[] = [
         category: 'domestic',
         duration: '3 Nights / 4 Days',
         nights: 3, days: 4,
-        price: 13999, originalPrice: 19000,
+        
         description: 'Hyderabad — the City of Nizams — is where 400-year-old monuments stand beside gleaming tech parks. This package takes you through the city\'s glorious past and vibrant present. Marvel at the iconic Charminar, explore the massive Golconda Fort with its acoustic wonders, get lost in the fantasy world of Ramoji Film City (the world\'s largest film studio), and most importantly — feast on the legendary Hyderabadi Biryani that the city is famous for! A perfect blend of history, food, and entertainment.',
         images: [
             '/images/photo-1588416936097-41850ab3d86d.jpg'
@@ -403,7 +403,7 @@ export const packages: TourPackage[] = [
         category: 'domestic',
         duration: '6 Nights / 7 Days',
         nights: 6, days: 7,
-        price: 28999, originalPrice: 38000,
+        
         description: 'Arunachal Pradesh is India\'s last great frontier — a land of towering monasteries perched on misty mountains, pristine alpine lakes, and winding roads through some of the most dramatic landscapes on Earth. Visit the 400-year-old Tawang Monastery (India\'s largest), cross the spine-tingling Sela Pass at 13,700 feet, gaze at the crystal-clear Madhuri Lake (made famous by the Bollywood actress), and experience the warm hospitality of the Monpa people. This is adventure tourism at its finest!',
         images: [
             '/images/photo-1504233529578-6d46baba6d34.jpg',
@@ -430,7 +430,7 @@ export const packages: TourPackage[] = [
         category: 'domestic',
         duration: '6 Nights / 7 Days',
         nights: 6, days: 7,
-        price: 19999, originalPrice: 28000,
+        
         description: 'Experience the best of Himachal Pradesh in one grand tour! This circuit covers three iconic hill stations — the colonial charm of Shimla, the adventure playground of Manali, and the spiritual tranquility of Dharamshala. Walk along the Ridge in Shimla, play in the snow at Rohtang, and visit the Dalai Lama\'s temple in McLeodganj. With pine forests, apple orchards, snow-capped peaks, and steaming chai at every turn, this is the ultimate North Indian hill station holiday.',
         images: [
 
@@ -456,7 +456,7 @@ export const packages: TourPackage[] = [
         category: 'domestic',
         duration: '3 Nights / 4 Days',
         nights: 3, days: 4,
-        price: 11999, originalPrice: 15000,
+        
         description: 'Varanasi (Kashi) is the oldest living city in the world — a place that has been continuously inhabited for over 5,000 years. This spiritual tour takes you to the heart of Hindu pilgrimage. Witness the mesmerizing Ganga Aarti at Dashashwamedh Ghat, take a sunrise boat ride past the ancient ghats, seek blessings at the holy Kashi Vishwanath Temple, and visit the peaceful Sarnath — where Lord Buddha gave his first sermon. Varanasi is not just a city, it\'s an experience that transforms you.',
         images: [
             '/images/photo-1561361513-2d000a50f0dc.jpg',
@@ -479,7 +479,7 @@ export const packages: TourPackage[] = [
         category: 'domestic',
         duration: '4 Nights / 5 Days',
         nights: 4, days: 5,
-        price: 32999, originalPrice: 45000,
+        
         description: 'Lakshadweep — India\'s own Maldives! This stunning archipelago of 36 islands in the Arabian Sea offers pristine white sand beaches, crystal-clear turquoise lagoons, and some of the best coral reefs in the world. Stay on Agatti or Bangaram Island, where the only sounds are waves and birdsong. Snorkel through vibrant coral gardens, kayak across sheltered lagoons, take a glass-bottom boat ride to spot exotic marine life, and sleep under a sky full of stars. Pure, untouched, tropical paradise!',
         images: [
             '/images/photo-1544551763-46a013bb70d5.jpg',

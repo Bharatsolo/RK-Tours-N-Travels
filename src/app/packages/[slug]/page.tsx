@@ -1,7 +1,7 @@
 import { notFound } from 'next/navigation';
 import { MapPin, Clock, CheckCircle, XCircle } from 'lucide-react';
 import { packages } from '@/data/packages';
-import { formatCurrency } from '@/utils/formatCurrency';
+
 import { getWhatsAppLink, contactInfo } from '@/data/contact';
 import ImageGallery from '@/components/ImageGallery';
 
@@ -121,17 +121,13 @@ export default async function PackageDetail({ params }: { params: Promise<{ slug
                 <div className="lg:col-span-1">
                     <div className="sticky top-24 bg-white p-6 rounded-xl shadow-xl border border-gray-100">
                         <div className="mb-6">
-                            <p className="text-slate-500 text-sm mb-1">Starting from</p>
-                            <div className="flex items-end gap-2">
-                                <span className="text-3xl font-bold text-primary-dark">{formatCurrency(pkg.price)}</span>
-                                <span className="text-slate-400 line-through mb-1">{formatCurrency(pkg.originalPrice)}</span>
-                            </div>
-                            <p className="text-xs text-slate-400 mt-1">per person on twin sharing</p>
+                            <h3 className="text-xl font-bold text-primary-dark text-center">Interested in this trip?</h3>
+                            <p className="text-sm text-slate-500 text-center mt-2">Get a customized itinerary and quote.</p>
                         </div>
 
                         <div className="space-y-4">
                             <a
-                                href={getWhatsAppLink(`Hi RK Tours, I am interested in booking: ${pkg.name} (${pkg.duration})`)}
+                                href={getWhatsAppLink(`Hi RK Tours, I am enquiring about: ${pkg.name} (${pkg.duration})`)}
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="block w-full text-center bg-[#25D366] hover:bg-green-600 text-white font-bold py-4 rounded-lg shadow-lg transition-transform hover:scale-[1.02] active:scale-95"
@@ -147,7 +143,7 @@ export default async function PackageDetail({ params }: { params: Promise<{ slug
                         </div>
 
                         <div className="mt-6 text-center text-xs text-slate-400">
-                            *Prices subject to availability. Terms apply.
+                            *Customizable packages available. Terms apply.
                         </div>
                     </div>
                 </div>

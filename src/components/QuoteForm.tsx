@@ -73,7 +73,7 @@ export default function QuoteForm() {
 
                     <div className="bg-green-50 border border-green-200 rounded-xl p-4 max-w-sm mx-auto mb-6">
                         <p className="text-sm text-green-700">
-                            💬 We&apos;ll reach out to you shortly with a personalized itinerary and the best prices!
+                            💬 We&apos;ll reach out to you shortly with a personalized itinerary!
                         </p>
                     </div>
 

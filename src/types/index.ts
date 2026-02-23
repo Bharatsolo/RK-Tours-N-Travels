@@ -5,8 +5,6 @@ export interface TourPackage {
     duration: string;
     nights: number;
     days: number;
-    price: number; // Offer Price
-    originalPrice: number; // Cross-out price
     description: string;
     images: string[];
     highlights: string[];

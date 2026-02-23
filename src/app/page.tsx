@@ -73,7 +73,7 @@ export default function Home() {
             <div className="flex flex-col items-center gap-2">
               <div className="bg-green-100 p-3 rounded-full"><ShieldCheck size={28} className="text-green-600" /></div>
               <p className="font-bold text-lg text-primary-dark">100%</p>
-              <p className="text-xs text-slate-500 uppercase tracking-wide">Secure Booking</p>
+              <p className="text-xs text-slate-500 uppercase tracking-wide">Secure Planning</p>
             </div>
           </div>
         </div>

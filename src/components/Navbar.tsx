@@ -3,14 +3,12 @@
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Menu, X, Phone, GitCompareArrows } from 'lucide-react';
+import { Menu, X, Phone } from 'lucide-react';
 import { contactInfo, getWhatsAppLink } from '@/data/contact';
-import { useCompare } from '@/components/CompareProvider';
 
 export default function Navbar() {
     const [isOpen, setIsOpen] = useState(false);
     const [scrolled, setScrolled] = useState(false);
-    const { compareList } = useCompare();
     const pathname = usePathname();
     const isHome = pathname === '/';
 
@@ -47,15 +45,6 @@ export default function Navbar() {
                     <Link href="/blog" className="text-white hover:text-accent transition-colors font-medium">Blog</Link>
                     <Link href="/contact" className="text-white hover:text-accent transition-colors font-medium">Contact</Link>
 
-                    {/* Compare Badge */}
-                    <Link href="/compare" className="relative text-white hover:text-accent transition-colors">
-                        <GitCompareArrows size={20} />
-                        {compareList.length > 0 && (
-                            <span className="absolute -top-2 -right-2 bg-saffron text-white text-[10px] font-bold w-5 h-5 rounded-full flex items-center justify-center">
-                                {compareList.length}
-                            </span>
-                        )}
-                    </Link>
 
                     <a href={`tel:${contactInfo.phone}`} className="flex items-center gap-2 text-white/90 hover:text-white transition-colors text-sm">
                         <Phone size={16} className="text-accent" />
@@ -83,9 +72,6 @@ export default function Navbar() {
                     <Link href="/packages" onClick={() => setIsOpen(false)} className="text-white text-lg font-medium">Packages</Link>
                     <Link href="/blog" onClick={() => setIsOpen(false)} className="text-white text-lg font-medium">Blog</Link>
                     <Link href="/contact" onClick={() => setIsOpen(false)} className="text-white text-lg font-medium">Contact</Link>
-                    <Link href="/compare" onClick={() => setIsOpen(false)} className="text-white text-lg font-medium flex items-center gap-2">
-                        Compare {compareList.length > 0 && <span className="bg-saffron text-white text-xs px-2 py-0.5 rounded-full">{compareList.length}</span>}
-                    </Link>
                     <div className="h-px bg-white/10 my-1" />
                     <a href={`tel:${contactInfo.phone}`} className="text-accent font-bold text-lg">{contactInfo.phone}</a>
                 </div>

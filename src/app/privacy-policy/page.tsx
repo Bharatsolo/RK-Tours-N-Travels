@@ -71,7 +71,7 @@ export default function PrivacyPolicyPage() {
                         <li><strong>Opt-out:</strong> Unsubscribe from promotional communications at any time</li>
                     </ul>
                     <p className="text-slate-600 leading-relaxed mt-3">
-                        To exercise any of these rights, please contact us at <a href="mailto:rktoursntravels5@gmail.com" className="text-[#1e3a8a] font-bold hover:underline">rktoursntravels5@gmail.com</a>.
+                        To exercise any of these rights, please contact us at <a href="mailto:rktoursntravels94@gmail.com" className="text-[#1e3a8a] font-bold hover:underline">rktoursntravels94@gmail.com</a>.
                     </p>
 
                     <h2 className="text-xl font-bold text-[#172554] font-serif mt-8">8. Cookies</h2>
@@ -90,7 +90,7 @@ export default function PrivacyPolicyPage() {
                     </p>
                     <div className="bg-gray-50 rounded-xl p-6 mt-3">
                         <p className="text-slate-700 font-medium">RK Tours N Travels</p>
-                        <p className="text-slate-600 text-sm">📧 rktoursntravels5@gmail.com</p>
+                        <p className="text-slate-600 text-sm">📧 rktoursntravels94@gmail.com</p>
                         <p className="text-slate-600 text-sm">📱 +91 8331051132</p>
                     </div>
                 </div>

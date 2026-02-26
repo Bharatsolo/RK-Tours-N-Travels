@@ -1,3 +1,5 @@
+'use client';
+
 import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowRight, ShieldCheck, HeartHandshake, Map, Award, Users, Clock, Star } from 'lucide-react';
@@ -6,9 +8,13 @@ import { packages } from '@/data/packages';
 import { testimonials } from '@/data/testimonials';
 import { faqs } from '@/data/faq';
 import FAQ from '@/components/FAQ';
+import TripQuiz from '@/components/TripQuiz';
+import DestinationGallery from '@/components/DestinationGallery';
+import { useState } from 'react';
 
 export default function Home() {
   const featuredPackages = packages.filter(p => p.isBestSeller).slice(0, 6);
+  const [isQuizOpen, setIsQuizOpen] = useState(false);
 
   return (
     <>
@@ -38,9 +44,9 @@ export default function Home() {
             <Link href="/packages" className="btn-action shadow-xl hover:scale-105 transition-transform">
               Explore Packages
             </Link>
-            <Link href="/contact" className="bg-white text-primary-dark font-bold py-3 px-8 rounded-lg hover:bg-gray-100 transition-colors shadow-lg">
+            <button onClick={() => setIsQuizOpen(true)} className="bg-white text-primary-dark font-bold py-3 px-8 rounded-lg hover:bg-gray-100 transition-colors shadow-lg">
               Plan My Trip
-            </Link>
+            </button>
           </div>
         </div>
 
@@ -99,6 +105,18 @@ export default function Home() {
               View All Packages <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
             </Link>
           </div>
+        </div>
+      </section>
+
+      {/* DESTINATION GALLERY */}
+      <section className="section-padding bg-white">
+        <div className="container-custom">
+          <div className="text-center mb-12">
+            <span className="text-accent font-bold uppercase tracking-widest text-sm">Explore</span>
+            <h2 className="text-3xl md:text-4xl font-bold mt-2">Top Destinations</h2>
+            <div className="w-20 h-1 bg-accent mx-auto mt-4 rounded-full" />
+          </div>
+          <DestinationGallery />
         </div>
       </section>
 
@@ -211,6 +229,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+      {/* QUIZ MODAL */}
+      <TripQuiz isOpen={isQuizOpen} onClose={() => setIsQuizOpen(false)} />
     </>
   );
 }

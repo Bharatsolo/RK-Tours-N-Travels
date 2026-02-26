@@ -118,7 +118,7 @@ export default function TermsOfServicePage() {
                     </p>
                     <div className="bg-gray-50 rounded-xl p-6 mt-3">
                         <p className="text-slate-700 font-medium">RK Tours N Travels</p>
-                        <p className="text-slate-600 text-sm">📧 rktoursntravels5@gmail.com</p>
+                        <p className="text-slate-600 text-sm">📧 rktoursntravels94@gmail.com</p>
                         <p className="text-slate-600 text-sm">📱 +91 8331051132</p>
                     </div>
                 </div>
